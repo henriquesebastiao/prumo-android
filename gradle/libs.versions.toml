@@ -34,7 +34,7 @@ ktlint = "1.8.0"
 junit = "4.13.2"
 turbine = "1.2.1"
 mockk = "1.14.12"
-robolectric = "4.17"
+robolectric = "4.18.1"
 paging = "3.5.3"
 # The cache of the server's answers (Fase 4). Checked on Google Maven 2026-11-09.
 room = "2.8.5"
